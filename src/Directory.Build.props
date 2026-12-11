@@ -25,7 +25,7 @@
     <PackageProjectUrl>https://github.com/YellowLineParking/Appy.Spatial.GeoJSON</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReleaseNotes>https://github.com/YellowLineParking/Appy.Spatial.GeoJSON/releases</PackageReleaseNotes>
-    <PackageTags>NET10;NET8</PackageTags>
+    <PackageTags>NET10</PackageTags>
   </PropertyGroup>
 
   <PropertyGroup>
