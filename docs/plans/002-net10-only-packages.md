@@ -30,7 +30,7 @@ installing the .NET 8 runtime in CI. Dropping a target framework is breaking, so
   Test: after deleting `src/*/bin` and `src/*/obj`, `dotnet build` of each csproj builds `net10.0`
   only (no `bin/Release/net8.0`); `dotnet test src/Appy.Spatial.GeoJSON.Tests/Appy.Spatial.GeoJSON.Tests.csproj`
   reports 12/12 on `net10.0` (baseline: 12/12 on each of `net10.0` and `net8.0`).
-- [ ] 2. `build: suppress PKV006 for the dropped net8.0`. `dotnet pack` of each library fails with
+- [x] 2. `build: suppress PKV006 for the dropped net8.0`. `dotnet pack` of each library fails with
   PKV006 for `net8.0` against 2.0.1 (red; Task 1 alone breaks pack, so this lands before any
   `dotnet cake` proof). Generate `src/*/CompatibilitySuppressions.xml` with
   `-p:ApiCompatGenerateSuppressionFile=true`; keep only the PKV006 `net8.0` entries.
