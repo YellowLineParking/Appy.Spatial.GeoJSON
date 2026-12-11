@@ -32,11 +32,10 @@ jobs:
           key: ${{ runner.os }}-nuget-${{ hashFiles('dotnet-tools.json', 'src/Directory.Packages.props') }}
           restore-keys: ${{ runner.os }}-nuget-
 
-      - name: Setup .NET SDK (global.json + .NET 8 for tests)
+      - name: Setup .NET SDK (global.json)
         uses: actions/setup-dotnet@v5
         with:
           global-json-file: global.json
-          dotnet-version: 8.0.x
 
       - name: Publish
         shell: bash

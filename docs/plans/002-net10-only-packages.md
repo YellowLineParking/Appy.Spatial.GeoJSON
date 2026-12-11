@@ -39,7 +39,7 @@ installing the .NET 8 runtime in CI. Dropping a target framework is breaking, so
 - [x] 3. `build: start versions at 3.0`. `MinVerMinimumMajorMinor` 3.0 in
   `src/Directory.Build.targets` and `.WithMinimumMajorMinor("3.0")` in `build.cake`.
   Test: `dotnet cake` logs `3.0.0-preview.0.N` (before: `2.0.2-preview.0.N`); the nupkg names match it.
-- [ ] 4. `ci: install the SDK from global.json only`. Remove `dotnet-version: 8.0.x` from the
+- [x] 4. `ci: install the SDK from global.json only`. Remove `dotnet-version: 8.0.x` from the
   three `setup-dotnet` steps (`ci.yaml` x2, `publish.yaml`) and rename the step
   `Setup .NET SDK (global.json)`.
   Test: `git grep "8.0.x" .github` is empty; PR checks green on Windows, macOS and Linux.
