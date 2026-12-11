@@ -36,7 +36,7 @@ installing the .NET 8 runtime in CI. Dropping a target framework is breaking, so
   `-p:ApiCompatGenerateSuppressionFile=true`; keep only the PKV006 `net8.0` entries.
   Test: pack is green with warnings as errors; no CP0xxx diagnostics; each nupkg holds
   `lib/net10.0/` only and one `net10.0` dependency group.
-- [ ] 3. `build: start versions at 3.0`. `MinVerMinimumMajorMinor` 3.0 in
+- [x] 3. `build: start versions at 3.0`. `MinVerMinimumMajorMinor` 3.0 in
   `src/Directory.Build.targets` and `.WithMinimumMajorMinor("3.0")` in `build.cake`.
   Test: `dotnet cake` logs `3.0.0-preview.0.N` (before: `2.0.2-preview.0.N`); the nupkg names match it.
 - [ ] 4. `ci: install the SDK from global.json only`. Remove `dotnet-version: 8.0.x` from the
