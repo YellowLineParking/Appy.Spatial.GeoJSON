@@ -16,7 +16,7 @@ AppyWay geojson model and json serialization converters.
 
 ## Supported frameworks
 
-The packages target `net10.0` and `net8.0`; apps on `net9.0` use the `net8.0` build.
+From 3.0 the packages target `net10.0` only. Apps on `net8.0` or `net9.0` should stay on 2.0.1.
 Version 2.0 dropped `netstandard2.0` and `net6.0`: .NET Framework and older .NET apps should stay
 on 1.4.x.
 

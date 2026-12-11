@@ -1,6 +1,6 @@
 # net10.0 Only Packages
 
-- **Status:** Planned
+- **Status:** Complete
 - **Branch:** `chore/net10-only`
 
 ## Summary
@@ -43,7 +43,7 @@ installing the .NET 8 runtime in CI. Dropping a target framework is breaking, so
   three `setup-dotnet` steps (`ci.yaml` x2, `publish.yaml`) and rename the step
   `Setup .NET SDK (global.json)`.
   Test: `git grep "8.0.x" .github` is empty; PR checks green on Windows, macOS and Linux.
-- [ ] 5. `docs: note net10.0 only for 3.0`. README "Supported frameworks": `net10.0` only from 3.0;
+- [x] 5. `docs: note net10.0 only for 3.0`. README "Supported frameworks": `net10.0` only from 3.0;
   `net8.0`/`net9.0` apps stay on 2.0.1, .NET Framework on 1.4.x. AGENTS.md: tests run on `net10.0`.
   `docs/Architecture.md`: plan row to Complete.
   Test: `git grep -n "net8" README.md AGENTS.md` shows only the stay-on-2.0.1 note; links resolve.
@@ -63,9 +63,9 @@ installing the .NET 8 runtime in CI. Dropping a target framework is breaking, so
 
 ## Verification
 
-- [ ] `dotnet cake` (Default target) green locally, warnings as errors, 12/12 tests on `net10.0`.
-- [ ] Nuspecs: only a `net10.0` group; Newtonsoft depends on `Newtonsoft.Json` >= 13.0.4.
-- [ ] Package validation passes with only PKV006 (`net8.0`) suppressed.
+- [x] `dotnet cake` (Default target) green locally, warnings as errors, 12/12 tests on `net10.0`.
+- [x] Nuspecs: only a `net10.0` group; Newtonsoft depends on `Newtonsoft.Json` >= 13.0.4.
+- [x] Package validation passes with only PKV006 (`net8.0`) suppressed.
 - [ ] PR CI green on all three OS jobs.
 - [ ] Done when merged and nuget.org lists 3.0.0 for the three packages.
 

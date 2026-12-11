@@ -51,4 +51,4 @@ publishes a `-preview` build with the commit height.
 | Plan | Status | Summary |
 |------|--------|---------|
 | [001 .NET 10 Migration](plans/001-net10-migration.md) | Complete | `net10.0;net8.0`, SDK 10, Cake 6, xUnit v3; release 2.0.0 |
-| [002 net10.0 Only Packages](plans/002-net10-only-packages.md) | Planned | Drop `net8.0`; release 3.0.0 |
+| [002 net10.0 Only Packages](plans/002-net10-only-packages.md) | Complete | Drop `net8.0`; release 3.0.0 |
