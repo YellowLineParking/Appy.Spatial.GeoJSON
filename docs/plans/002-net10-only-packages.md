@@ -19,7 +19,8 @@ installing the .NET 8 runtime in CI. Dropping a target framework is breaking, so
 | Package validation baseline stays **2.0.1**, PKV006 suppressed for `net8.0` only | 2.0.1 ships `lib/net10.0`, so ApiCompat still compares the `net10.0` API (CP0xxx). Only the dropped TFM is suppressed | Move the baseline to 3.0.0 now: not published yet. Drop validation: loses the API guard |
 | CI: `setup-dotnet` from `global.json` only | No `net8.0` test run left to need the .NET 8 runtime; Cake, MinVer and gpr run on SDK 10 | Keep `8.0.x`: dead install |
 | `PackageTags` `NET10` | Matches the targets | Keep `NET8`: misleading on nuget.org |
-| No CHANGELOG file | The repo keeps none; `PackageReleaseNotes` points to GitHub releases. The README and the 3.0.0 release notes carry the break | Add a CHANGELOG for one entry |
+| No CHANGELOG file (maintainer decision) | The repo keeps none; `PackageReleaseNotes` points to GitHub releases. The README and the 3.0.0 release notes carry the break | Add a CHANGELOG for one entry |
+| Tag `3.0.0` right after the merge (maintainer decision) | Publishes the stable release at once; listed as a post-merge step in the PR | Wait and ship previews first |
 
 ## Tasks
 
@@ -70,8 +71,8 @@ installing the .NET 8 runtime in CI. Dropping a target framework is breaking, so
 
 ## Release
 
-Maintainers rebase-merge the PR; the master push publishes `3.0.0-preview.0.N`. Tagging `3.0.0` on
-master publishes the release; its GitHub release notes state that `net8.0`/`net9.0` users stay on
+Maintainers rebase-merge the PR; the master push publishes `3.0.0-preview.0.N`. Right after the merge,
+tagging `3.0.0` on master publishes the release; its GitHub release notes state that `net8.0`/`net9.0` users stay on
 2.0.1. Then `docs(readme): change packages version to 3.0.0` (badges), move
 `PackageValidationBaselineVersion` to 3.0.0 and delete the `CompatibilitySuppressions.xml` files.
 
