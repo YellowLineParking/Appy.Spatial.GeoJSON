@@ -14,7 +14,7 @@ var configFilePath = "config.yml";
 var taskConfigManager = new ProjectTaskConfigurationManager();
 var projectDescriptors = ProjectLoader.Load(Context, configFilePath, basePath, configuration).Projects;
 var version = MinVer(settings => settings
-    .WithMinimumMajorMinor("2.0")
+    .WithMinimumMajorMinor("3.0")
     .WithDefaultPreReleasePhase("preview")
     .WithVerbosity(MinVerVerbosity.Info));
 
