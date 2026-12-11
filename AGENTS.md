@@ -39,7 +39,7 @@ dotnet test src/Appy.Spatial.GeoJSON.slnx --filter "FullyQualifiedName~Serialisa
 - **Versioning**: MinVer derives the version from git tags (`2.0.0`). No version is stored in files.
 - **Package validation**: `dotnet pack` checks each package against the last release
   (`PackageValidationBaselineVersion` in `src/Directory.Build.targets`). API breaks fail the build.
-- **Tests**: xUnit v3 + FluentAssertions, run on `net10.0` and `net8.0`. Every geometry round-trips
+- **Tests**: xUnit v3 + FluentAssertions, run on `net10.0`. Every geometry round-trips
   through both serializers, as the base type and the concrete type, bare and inside a `Feature`.
   Keep both converter packages in step.
 - **Package source**: `nuget.config` restores from nuget.org only.
@@ -50,7 +50,7 @@ dotnet test src/Appy.Spatial.GeoJSON.slnx --filter "FullyQualifiedName~Serialisa
 ## Git Conventions
 
 - Branch: `feat/<desc>`, `fix/<desc>`, `docs/<desc>`.
-- Commits: conventional commits, one line, e.g. `feat(net8): add net8 and drop support for net7`.
+- Commits: conventional commits, one line, e.g. `feat!: target net10.0 only`.
   See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Documentation
