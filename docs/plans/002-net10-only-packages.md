@@ -24,7 +24,7 @@ installing the .NET 8 runtime in CI. Dropping a target framework is breaking, so
 
 ## Tasks
 
-- [ ] 1. `feat!: target net10.0 only`. In the three library csproj files and the test csproj,
+- [x] 1. `feat!: target net10.0 only`. In the three library csproj files and the test csproj,
   `<TargetFrameworks>net10.0;net8.0</TargetFrameworks>` becomes `<TargetFramework>net10.0</TargetFramework>`.
   `PackageTags` in `src/Directory.Build.props` becomes `NET10`.
   Test: after deleting `src/*/bin` and `src/*/obj`, `dotnet build` of each csproj builds `net10.0`
