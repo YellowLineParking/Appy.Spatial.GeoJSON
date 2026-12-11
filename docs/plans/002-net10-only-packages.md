@@ -76,6 +76,8 @@ tagging `3.0.0` on master publishes the release; its GitHub release notes state 
 2.0.1. Then `docs(readme): change packages version to 3.0.0` (badges), move
 `PackageValidationBaselineVersion` to 3.0.0 and delete the `CompatibilitySuppressions.xml` files.
 
+Done: README badges read the latest version from nuget.org, the baseline is 3.0.0 and the suppression files are gone.
+
 ## Key Files
 
 ```
